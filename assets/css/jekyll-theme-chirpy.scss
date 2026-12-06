@@ -13,3 +13,20 @@
 ';
 
 /* append your custom style below */
+#avatar{
+  box-shadow: none !important;
+}
+* {
+  --main-bg: #451b3b;
+  --sidebar-bg: #451b3b;
+  --topbar-bg: rgba(0, 0, 0, 0);
+  --card-bg: rgba(255,255,255, 0.1);
+  --card-shadow: rgba(0,0,0,0);
+  --site-title-color: rgb(255,255,255);
+  --text-color: rgb(255,255,255);
+  --text-muted-color: rgb(255, 255, 255,.5);
+  --site-subtitle-color:  rgb(255, 255, 255,.5);
+  --sidebar-hover-bg: rgba(0,0,0,0);
+  --sidebar-muted-color: rgba(255,255,255,0.5);
+  // --sidebar-muted-color: #rgb(255, 255, 0) !important;
+}
